@@ -1,0 +1,4 @@
+# Go-to-market (assumptions, not results)
+**ICP:** startups/agencies spending $500+/mo on LLM APIs who suspect they overpay; secondarily indie builders. **Wedge:** free audit with honest "already efficient" verdicts — trust is the differentiator vs calculators that always find savings.
+**Channels to test:** (1) shareable report links (built-in virality: OG image shows the saving), (2) build-in-public posts with real audit teardowns, (3) communities (Indie Hackers, r/LLMDevs, Discord servers), (4) SEO pages per model pair ("GPT-5.5 vs Sonnet 5.5 cost"), (5) partnerships with AI agencies.
+**Funnel:** audit → email capture → report → call → implementation/routing subscription. **Pricing hypothesis:** free audit; $49/mo monitoring (price-drop alerts, monthly re-audit); implementation fee for routing setup. Validate willingness to pay before building billing.
