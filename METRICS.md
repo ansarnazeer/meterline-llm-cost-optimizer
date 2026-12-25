@@ -1,2 +1,4 @@
 # Metrics to track
 **Activation:** audits started → completed (target >70%). **Capture:** email capture rate per completed audit. **Virality:** share-link copies and report views per audit. **Trust:** % audits with "already efficient" verdict (should be non-trivial; near 0% would mean we're inventing savings). **Quality:** recommendation acceptance in follow-up emails; reported quality regressions. **Revenue:** monitoring conversion, implementation calls booked. **Cost safety:** LLM classification spend/day vs cap; rate-limit hits. **Freshness:** days since pricing table verified (alert >30).
+
+**Outcome metrics to add next:** cost per successful task (not just per request), retry rate after model switch, quality regression reports, latency change, and actual savings realised vs audit estimate. A recommendation only counts as a win if realised savings hold without quality loss.
